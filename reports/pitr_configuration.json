@@ -1,0 +1,21 @@
+{
+  "DBInstanceIdentifier": "rds-backup-dr-pitr-restore",
+  "DBInstanceStatus": "available",
+  "Engine": "postgres",
+  "EngineVersion": "16.16",
+  "DBInstanceClass": "db.t4g.small",
+  "AllocatedStorage": 20,
+  "StorageType": "gp3",
+  "StorageEncrypted": true,
+  "PubliclyAccessible": false,
+  "MultiAZ": false,
+  "BackupRetentionPeriod": 0,
+  "PendingModifiedValues": {},
+  "DBParameterGroups": [
+    {
+      "DBParameterGroupName": "rds-backup-dr-postgres16",
+      "ParameterApplyStatus": "in-sync"
+    }
+  ],
+  "DeletionProtection": false
+}

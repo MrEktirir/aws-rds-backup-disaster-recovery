@@ -1,0 +1,6 @@
+validated_at_utc=2026-12-30T13:40:03Z
+disaster_start_to_request_seconds_approx=171
+available_to_validation_seconds=1973
+request_to_validation_seconds=2820
+disaster_start_to_validation_seconds_approx=2991
+target_age_at_disaster_seconds_approx=596

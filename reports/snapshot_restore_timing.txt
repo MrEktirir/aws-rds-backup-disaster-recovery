@@ -1,0 +1,7 @@
+started_at_utc=2026-12-30T12:01:22Z
+started_at_epoch=1798632082
+available_at_utc=2026-12-30T12:09:57Z
+available_at_epoch=1798632597
+infrastructure_recovery_seconds=515
+validated_at_utc=2026-12-30T12:19:14Z
+validated_recovery_seconds=1072

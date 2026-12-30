@@ -1,0 +1,56 @@
+{
+    "tables": {
+        "orders": {
+            "sha256": "312192b4cfd8a92c25410628114171152f78db79f79cfd0daec8b2ffd215acfb",
+            "row_count": 50100
+        },
+        "payments": {
+            "sha256": "8e14b8c111a4ede101417ff7afdd83c0ba9bf2a4cfb3b426ace4c5629ddce2fa",
+            "row_count": 50100
+        },
+        "products": {
+            "sha256": "b26bc94fb62d3f9b3eebc04e2f598de98849e12f072d60944ce0ce4c016a6d22",
+            "row_count": 5000
+        },
+        "customers": {
+            "sha256": "981518ad2ca93649a848e2e22530e6e13f1af8c799c6d1807d34fa09e560c703",
+            "row_count": 10000
+        },
+        "inventory": {
+            "sha256": "8c7a0aaac71a4dbc1cd7de22e7c507af809968aea9f6daeb54a6820813f69605",
+            "row_count": 5000
+        },
+        "categories": {
+            "sha256": "1d65b54ee4e5793f533fb793e059939d9b9e3ca303300383285315b76e52ed4a",
+            "row_count": 50
+        },
+        "order_items": {
+            "sha256": "e56e3548a4486bc259cbf05a6cd7b75214e893e77f0d647a6531a3fa28fd7e1f",
+            "row_count": 150300
+        },
+        "inventory_movements": {
+            "sha256": "de17a087a7d36b77d5d9667703f57c3ab38ee533c7d58dede2f6cb58ed18649f",
+            "row_count": 29950
+        }
+    },
+    "dataset": "OMDRS",
+    "total_rows": 300500,
+    "captured_at_utc": "2026-12-30T13:40:02.334349+00:00",
+    "business_metrics": {
+        "total_order_amount": 221719607.62,
+        "total_payment_amount": 221719607.62,
+        "refunded_payment_amount": 44270464.14,
+        "total_order_item_amount": 221719607.62,
+        "completed_payment_amount": 133427425.69,
+        "total_inventory_quantity": 6396248,
+        "total_inventory_movement_quantity": 6396248
+    },
+    "integrity_violations": {
+        "negative_inventory": 0,
+        "order_amount_mismatch": 0,
+        "payment_amount_mismatch": 0,
+        "incorrect_order_item_count": 0,
+        "products_without_inventory": 0,
+        "inventory_quantity_mismatch": 0
+    }
+}

@@ -1,0 +1,10 @@
+requested_at_utc=2026-12-30T13:40:46Z
+observed_available_utc=2026-12-30T13:41:59Z
+{
+  "DBSnapshotIdentifier": "rds-backup-dr-baseline-ireland",
+  "DBInstanceIdentifier": "rds-backup-dr-source",
+  "Status": "available",
+  "Encrypted": true,
+  "EngineVersion": "16.16",
+  "SourceRegion": "eu-central-1"
+}

@@ -1,0 +1,4 @@
+backup_status=active
+earliest_restorable_time=2026-12-30T09:16:32.800000+00:00
+latest_restorable_time=2026-12-30T12:43:34+00:00
+verified_at_utc=2026-12-30T12:46:52Z

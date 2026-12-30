@@ -42,3 +42,43 @@ terraform.rc
 # Optional: ignore plan files saved before destroying Terraform configuration
 # Uncomment the line below if you want to ignore planout files.
 # planout
+
+# Private project state
+STATE.md
+
+# Terraform sensitive artifacts
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+.terraform/
+crash.log
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Private operational logs
+logs/
+
+/data/
+
+# Local evidence, credentials and alternate plan names
+*.log
+*.tfplan.*
+*.plan
+planout
+*.p12
+*.pfx
+.pgpass
+credentials

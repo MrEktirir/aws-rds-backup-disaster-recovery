@@ -1,0 +1,9 @@
+BEGIN
+DO
+disaster_started_at_utc=2026-12-30T12:50:12.446585Z
+DELETE 200
+DELETE 600
+DELETE 200
+DO
+COMMIT
+disaster_committed_by_utc=2026-12-30T12:50:12.559785Z
